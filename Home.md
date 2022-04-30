@@ -1,6 +1,5 @@
-<img src="https://user-images.githubusercontent.com/103119924/166104739-a531f1cf-ceaf-46ba-be5c-80c9f485aaba.jpg" width="200" height="200"/>
+<img src="https://user-images.githubusercontent.com/103119924/166104739-a531f1cf-ceaf-46ba-be5c-80c9f485aaba.jpg" width="300" height="200"/>
 
-<img src="https://user-images.githubusercontent.com/103383660/166104832-f386ac57-5645-4a54-b0a8-843c91e36b7c.png" width="200" height="200"/>
 
 
 
